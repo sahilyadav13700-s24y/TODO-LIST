@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Smart To-Do List</title>
+    <link rel="stylesheet" href="todo2.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header>
+            <div class="logo">✦ TaskFlow</div>
+            <button id="themeBtn" class="theme-btn">🌙</button>
+        </header>
+
+        <section class="hero">
+            <p class="eyebrow">YOUR PERSONAL PRODUCTIVITY SPACE</p>
+            <h1>Make today <span>amazing.</span></h1>
+            <p class="subtitle">Small steps. Big achievements.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>📋</span>
+                <p>Total Tasks</p>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>✅</span>
+                <p>Completed</p>
+                <h2 id="completed">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>⚡</span>
+                <p>Remaining</p>
+                <h2 id="remaining">0</h2>
+            </div>
+        </section>
+
+        <section class="task-panel">
+            <h2>My Tasks <span>✍️</span></h2>
+            <p class="panel-subtitle">What would you like to accomplish?</p>
+
+            <div class="input-box">
+                <input
+                    type="text"
+                    id="task"
+                    placeholder="Add your next task..."
+                    maxlength="150"
+                >
+                <button id="addBtn">＋ Add Task</button>
+            </div>
+
+            <div class="progress-info">
+                <span>Daily progress</span>
+                <span id="progressText">0%</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+
+            <p class="hint">
+                💡 Click a task to complete it · Double-click to delete
+            </p>
+
+            <ul id="myList"></ul>
+
+            <div id="emptyState">
+                <div class="empty-icon">📝</div>
+                <h3>Your journey starts here!</h3>
+                <p>Add your first task and make it happen.</p>
+            </div>
+
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <footer>Made with 💜 and a little ambition.</footer>
+
+    </div>
+
+    <div id="confetti-container" aria-hidden="true"></div>
+
+    <script src="todo2.js"></script>
+</body>
+</html>
